@@ -178,4 +178,4 @@ Restart Apache.
 
 ## Verify profiling is active
 
-Open http://phpipam in firefox. If profiling is active the "Profiler output" links is visible.
+Open http://phpipam in firefox. If profiling is active the "Profiler output" link is visible at the bottom of each page.
