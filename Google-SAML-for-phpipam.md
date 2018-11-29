@@ -16,6 +16,7 @@ Google: Set up your own custom SAML application: https://support.google.com/a/an
 ![SAML App Name](https://dl.dropboxusercontent.com/s/yo3v8eor0y5omlv/2.png?raw=1)
 
 - Enter a placeholder URL in the ACS and Entity fields. You’ll return and update these URLs after configuring IPAM. Leave Signed Response unchecked, and Name ID as email, format UNSPECIFIED. 
+
 ![Placeholder](https://dl.dropboxusercontent.com/s/iaugzourwrdj624/3.png?raw=1)
 
 - There are no required Attribute Mappings. Click Finish to save the SAML application. 
