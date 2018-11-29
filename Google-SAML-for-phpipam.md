@@ -99,9 +99,9 @@ or
 
 ### Troubleshooting Login Issues
 
-- Is the configuration in GApps is more than 24 old? Permissions can take up to 24 hrs to propagate top users.
-- Confirm the user is in an OU with access to the IPAM SAML app in GApps. 
-- Verify the username in IPAM matches the complete email of the user in GApps.
-- Verify the user in IPAM is configured to use SAML2 as their Auth method. 
-- Have user do normal web troubleshooting steps. (Incognito, etc).
+- Is the configuration in GApps is more than 24 old? Permissions can take up to 24 hrs to propagate to users.
+- Confirm the user is in an GApps OU with access to the IPAM SAML app. 
+- Verify the username in IPAM matches the complete primary email of the user in GApps.
+- Verify the user in IPAM is configured to use SAML2 for Auth. 
+- Do normal web troubleshooting steps (Incognito, etc).
 - Use tools such as the Chrome Extension [here](https://chrome.google.com/webstore/detail/saml-message-decoder/mpabchoaimgbdbbjjieoaeiibojelbhm?hl=en) or the Firefox tool [here](https://addons.mozilla.org/en-US/firefox/addon/saml-tracer/) to verify the SAML messages are valid. (passing the correct name, urls are correct, etc.)
