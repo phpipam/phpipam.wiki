@@ -7,6 +7,7 @@ Google: Set up your own custom SAML application: https://support.google.com/a/an
 - Select Apps → SAML apps → Create a new SAML App
 - Select the _“Setup my own custom App”_ option 
 - Copy the SSO URL and the Entity ID from this page & download the certificate 
+
 ![Create a new SAML App](https://dl.dropboxusercontent.com/s/o08rc2wyeyzppqw/1.png?raw=1)
 
 - On the next page provide a name and icon for phpipam. This is what will appear to user in the Google Apps grid. 
