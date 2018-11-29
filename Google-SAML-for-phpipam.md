@@ -42,13 +42,13 @@ _There are many way to do this. This method is simple and reliable._
 - From the Create new menu select _Create New SAML2 Authentication_
 
 - Enter the requested information and click Add to save the configuration 
-    - Description: Whatever works so you know which IdP was used to configure 
-    - Use Advanced Settings: false
-    - IDP Issuer: Entity ID you gathered in the first step setting up the Google SAML Application
-    - IDP Login url: ACS Url you gathered in the first step setting up the Google SAML Application 
-    - IDP logout url: Whatever you’d like. I just use the IPAM login page. 
-    - IDP Cert fingerprint: Gathered above from the .pem file
-    - IDP Cert algorithm: sha256
+    - Description: `Whatever works so you know which IdP was used to configure`
+    - Use Advanced Settings: `false`
+    - IDP Issuer: `Entity ID you gathered in the first step setting up the Google SAML Application`
+    - IDP Login url: `ACS Url you gathered in the first step setting up the Google SAML Application` 
+    - IDP logout url: `Whatever you’d like. I just use the IPAM login page`
+    - IDP Cert fingerprint: `Gathered above from the .pem file`
+    - IDP Cert algorithm: `sha256`
 
 ![SAML2 Connection Settings](https://dl.dropboxusercontent.com/s/d5dft7rrhwipt9v/5.png?raw=1)
 
@@ -61,11 +61,11 @@ _There are many way to do this. This method is simple and reliable._
 - Create a new user or update an existing. Note: if updating make sure their username in IPAM matches their GSuite email address. 
 
 - Enter required info
-  - Real Name
-  - Username = email@company.com
-  - e-mail = email@company.com
+  - Real Name = `Real Name`
+  - Username = `email@company.com`
+  - e-mail = `email@company.com`
   - User Role = select correct role for you deployment 
-  - Authentication Method = Switch this to SAML2(name of your auth method from above)
+  - Authentication Method = Switch this to SAML2 (name of your auth method from above)
   - Set remaining values as needed and add user. 
 
 ![User Creation](https://dl.dropboxusercontent.com/s/75disu84jv0xmx4/6.png?raw=1)
