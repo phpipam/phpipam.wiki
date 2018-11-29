@@ -19,7 +19,7 @@ Google: Set up your own custom SAML application: https://support.google.com/a/an
 
 ![Placeholder](https://dl.dropboxusercontent.com/s/iaugzourwrdj624/3.png?raw=1)
 
-- There are no required Attribute Mappings. Click Finish to save the SAML application. 
+- There are no additional required Attribute Mappings. Click Finish to save the SAML application. 
 
 - Turn on the SAML App per the instructions in this Google Support doc: https://support.google.com/a/answer/6087519?hl=en
     - Note: Depending on domain size this process could take 24 hours to propagate permissions to users. Even when a user can see the SAML app they may fail authentication during the first 24 hours after creating a new app. 
