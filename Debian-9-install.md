@@ -11,9 +11,9 @@ sudo mysql_secure_installation
 
 # download phpIPAM
 ```
-git clone --recursive https://github.com/phpipam/phpipam.git /var/www/phpipam
+sudo git clone --recursive https://github.com/phpipam/phpipam.git /var/www/phpipam
 cd /var/www/phpipam
-git checkout -b 1.3 origin/1.3
+sudo git checkout -b 1.3 origin/1.3
 ```
 
 # Config files
