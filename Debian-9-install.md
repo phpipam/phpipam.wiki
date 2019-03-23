@@ -17,9 +17,11 @@ git checkout -b 1.3 origin/1.3
 ```
 
 # Config files
-cp config.dist.php config.php 
-nano config.php 
-
+Copy config.php, and if need make any change you need.
+```
+sudo cp -v  config.dist.php config.php 
+sudo nano config.php 
+```
 ## apache2 config
 ```
 nano /etc/apache2/sites-available/000-default.conf
