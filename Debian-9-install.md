@@ -54,8 +54,8 @@ sudo chown www-data:www-data -R /var/www/phpipam/
 ## Update file access 
 ```
 cd /var/www/phpipam/
-find . -type f -exec chmod 0644 {} \;
-find . -type d -exec chmod 0755 {} \;
+sudo find . -type f -exec chmod 0644 {} \;
+sudo find . -type d -exec chmod 0755 {} \;
 ```
 # Make a Mysql user
 Modife USER and PASSWORD to fit you.
