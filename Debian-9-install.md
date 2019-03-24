@@ -24,10 +24,11 @@ sudo nano config.php
 ```
 ## apache2 config
 ```
-nano /etc/apache2/sites-available/000-default.conf
+sudo nano /etc/apache2/sites-available/000-default.conf
 ```
 Example config of apache:
 ```
+<VirtualHost *:80>
 	DocumentRoot /var/www/phpipam
 	<Directory "/var/www/phpipam">
 		Options FollowSymLinks
@@ -35,6 +36,10 @@ Example config of apache:
 		Order allow,deny
 		Allow from all
 	</Directory>
+	ErrorLog ${APACHE_LOG_DIR}/error.log
+	CustomLog ${APACHE_LOG_DIR}/access.log combined
+</VirtualHost>
+
 ```
 Enable apache2 rewrite and restarting the service.
 ```
@@ -58,10 +63,12 @@ sudo find . -type f -exec chmod 0644 {} \;
 sudo find . -type d -exec chmod 0755 {} \;
 ```
 # Make a Mysql user
-Modife USER and PASSWORD to fit you.
+Modife USER and PASSWORD to fit you, this is user will have access to **ALL** databases.
+This is a user to create user and database for phpIPMI via the html interface. 
 ```
 [root@ipam ~]# mysql -u root -p
 CREATE USER 'USER'@'localhost' IDENTIFIED BY 'PASSWORD';
 GRANT ALL PRIVILEGES ON *.* TO 'USER'@'localhost' with grant option;
 FLUSH PRIVILEGES;
 ```
+#
