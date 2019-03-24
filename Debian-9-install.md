@@ -2,7 +2,7 @@
 ```
 sudo apt update
 sudo apt upgrade -y
-sudo apt-get install  htop phpmyadmin fping php7.0-snmp apache2 mariadb-server php php-pear php7.0-gmp php7.0-mysql php7.0-mbstring php7.0-gd php7.0-mcrypt php7.0-curl git -y 
+sudo apt-get install  fping php7.0-snmp apache2 mariadb-server php php-pear php7.0-gmp php7.0-mysql php7.0-mbstring php7.0-gd php7.0-mcrypt php7.0-curl git -y 
 ```
 # Making Mysql secure
 ```
