@@ -13,7 +13,7 @@ sudo mysql_secure_installation
 ```
 sudo git clone --recursive https://github.com/phpipam/phpipam.git /var/www/phpipam
 cd /var/www/phpipam
-sudo git checkout -b 1.3 origin/1.3
+sudo git checkout -b 1.4 origin/1.4
 ```
 
 # Config files
